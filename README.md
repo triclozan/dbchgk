@@ -1,7 +1,7 @@
 # dbchgk
 
-Демо-репозиторий для показа работы Claude Projects с GitHub: ветки и pull request.
+A demo repository showing how Claude Projects works with GitHub: branches and pull requests.
 
-## Что внутри
+## What's inside
 
-- `index.html` — простая статическая страница, откройте её в браузере.
+- `index.html`: a simple static page, open it in your browser.
